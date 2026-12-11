@@ -23,8 +23,13 @@ a{color:inherit}
 .credit{margin:18px 0 0;font-size:12px;color:#5E5666;line-height:1.6}
 .dltop{display:inline-block;margin-top:6px;padding:2px 0;color:#5B3A73;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .dlbtn{display:block;margin:0 0 8px;padding:15px 16px;border-radius:999px;background:#FBE8F0;border:2px solid #C2507F;color:#7A2A4E;text-decoration:none;font-weight:700;font-size:16px}
-.dlrule{display:inline-block;margin-left:12px;font-size:13px;font-weight:400 !important}
-.notice{margin:0 0 18px;padding:12px 14px;border-radius:12px;background:#fff;border:1px dashed #E4D8EA;text-align:left;scroll-margin-top:72px}
+.rule{margin:8px 0 4px;border-radius:12px;background:#fff;border:1px dashed #E4D8EA}
+.rule summary{cursor:pointer;padding:10px 14px;font-size:14px;font-weight:700;color:#5B3A73;list-style:none}
+.rule summary::-webkit-details-marker{display:none}
+.rule summary::before{content:'＋';display:inline-block;width:1.4em;color:#C2507F}
+.rule[open] summary::before{content:'－'}
+.rule ul{margin:0;padding:0 14px 12px 2.4em;font-size:13px;line-height:1.7;color:#2B2030}
+.notice{margin:0 0 18px;padding:12px 14px;border-radius:12px;background:#fff;border:1px dashed #E4D8EA;text-align:left}
 .notice h3{margin:0 0 6px;font-size:14px;color:#3A2348}
 .notice ul{margin:0;padding-left:1.2em;font-size:13px;line-height:1.7;color:#2B2030}
 @media (min-width:800px){.pages{padding:20px 16px 8px}}
