@@ -28,9 +28,9 @@ a{color:inherit}
 .rule summary::-webkit-details-marker{display:none}
 .rule summary::before{content:'＋';display:inline-block;width:1.4em;color:#C2507F}
 .rule[open] summary::before{content:'－'}
-.rule ul{margin:0;padding:0 14px 12px 2.4em;font-size:13px;line-height:1.7;color:#2B2030}
+.rule ul{margin:0;padding:0 14px 12px 2.4em;font-size:min(13px,3.3vw);line-height:1.7;color:#2B2030}
 .notice{margin:0 0 18px;padding:12px 14px;border-radius:12px;background:#fff;border:1px dashed #E4D8EA;text-align:left}
 .notice h3{margin:0 0 6px;font-size:14px;color:#3A2348}
-.notice ul{margin:0;padding-left:1.2em;font-size:13px;line-height:1.7;color:#2B2030}
+.notice ul{margin:0;padding-left:1.2em;font-size:min(13px,3.3vw);line-height:1.7;color:#2B2030}
 @media (min-width:800px){.pages{padding:20px 16px 8px}}
 .doc .agenda li{line-height:1.3}
