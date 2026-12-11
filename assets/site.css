@@ -21,5 +21,9 @@ a{color:inherit}
 .bigbtn{display:block;padding:18px 16px;border-radius:999px;background:#5B3A73;color:#fff;text-decoration:none;font-weight:700;font-size:18px}
 .subbtn{display:block;margin-top:12px;padding:15px 16px;border-radius:999px;border:2px solid #5B3A73;color:#5B3A73;text-decoration:none;font-weight:700;font-size:16px;background:#fff}
 .credit{margin:18px 0 0;font-size:12px;color:#5E5666;line-height:1.6}
+.dltop{display:inline-block;margin-top:6px;padding:2px 0;color:#5B3A73;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.dlbtn{display:block;margin:0 0 8px;padding:15px 16px;border-radius:999px;background:#FBE8F0;border:2px solid #C2507F;color:#7A2A4E;text-decoration:none;font-weight:700;font-size:16px}
+.dlnote{margin:0 0 16px;font-size:12px;line-height:1.7;color:#5E5666}
+.dlnote a{color:#5B3A73;margin-left:4px}
 @media (min-width:800px){.pages{padding:20px 16px 8px}}
 .doc .agenda li{line-height:1.3}
